@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Directing 30-Second Continuous Shots in Seedance 2.5 Without Camera Wobble</title>
+<meta name="description" content="Seedance 2.5 holds #3 on Artificial Analysis I2V (1158 Elo) and supports up to 30-second multimodal clips with Draft Mode and Flash tiers for faster pre-visualization.">
+<style>
+  :root { --bg: #FAF9F6; --fg: #18181B; --muted: #52525B; --border: #E4E4E7; --accent: #C2532B; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.72; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 24px 80px; }
+  .meta { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+  h1 { font-size: 34px; line-height: 1.22; margin: 0 0 18px; letter-spacing: -0.02em; }
+  .cover { width: 100%; height: auto; border-radius: 14px; margin: 18px 0 24px; display: block; }
+  .tldr { font-size: 19px; line-height: 1.55; color: #27272A; background: #F1EFEA; padding: 18px 22px; border-left: 4px solid var(--accent); border-radius: 8px; margin: 0 0 32px; }
+  h2 { font-size: 23px; margin: 34px 0 14px; line-height: 1.3; }
+  p { margin: 0 0 16px; }
+  a { color: #0F4C81; text-decoration: underline; text-underline-offset: 3px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0 24px; font-size: 15px; background: #FFFFFF; border: 1px solid var(--border); }
+  th, td { padding: 11px 14px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: #F4F2ED; font-weight: 600; }
+  blockquote { margin: 20px 0; padding: 14px 18px; background: #F4F2ED; border-left: 3px solid var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; }
+  figure { margin: 24px 0 28px; }
+  figure img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); display: block; }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">2026-12-17 · Daniel Okonkwo · Senior ML Engineer</div>
+  <h1>Directing 30-Second Continuous Shots in Seedance 2.5 Without Camera Wobble</h1>
+  <img class="cover" src="cover.webp" alt="Seedance 2.5 editorial cover">
+  <div class="tldr"><strong>TLDR:</strong> Seedance 2.5 holds #3 on Artificial Analysis I2V (1158 Elo) and supports up to 30-second multimodal clips with Draft Mode and Flash tiers for faster pre-visualization.</div>
+  <h2>Why Single-Take 30s Sequences Still Need Draft Scouting</h2>
+<p>At $34.12 per minute on the <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" rel="noopener">Artificial Analysis Image-to-Video Leaderboard</a>, Dreamina Seedance 2.5 sits near the top for physics-aware motion (#3 I2V at 1158 Elo) while carrying the highest API minute rate among the top five. Jumping straight to full 30-second flagship renders on an untested prompt is expensive.</p>
+<p>On <a href="https://seedance2-5.co/" rel="noopener">Seedance 2.5</a>, the workspace places Seedance 2.5 Draft Mode, Seedance 2.5 Flash, and Seedance 2 Mini beside the main 30s 4K engine—letting directors verify motion paths and character clothing before committing full-tier credits.</p>
+<figure><img src="shot1.webp" alt="Artificial Analysis Image-to-Video Leaderboard screenshot" loading="lazy"><figcaption><em>Source: <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" rel="noopener">Artificial Analysis Image-to-Video Leaderboard</a></em></figcaption></figure>
+<h2>Four-Input Multimodal Control Matrix</h2>
+<table><thead><tr><th>Input Channel</th><th>Role in Scene</th><th>Typical Pitfall</th></tr></thead><tbody><tr><td><strong>Character Image</strong></td><td>Locks face, silhouette &amp; wardrobe</td><td>Low-res or side-profile crops drift</td></tr><tr><td><strong>Product / Prop Ref</strong></td><td>Preserves packaging geometry</td><td>Conflicting angles across refs</td></tr><tr><td><strong>Video Clip</strong></td><td>Transfers camera or actor motion</td><td>Exceeding scene duration pacing</td></tr><tr><td><strong>Audio Track</strong></td><td>Aligns lip-sync &amp; beat timing</td><td>Ambient music competing with speech</td></tr></tbody></table>
+<p>Lock blocking in a short Seedance 2.5 Flash draft first, then promote only the winning seed and reference set to the full 30-second Seedance 2.5 pass.</p>
+<figure><img src="shot2.webp" alt="Seedance 2.5 studio screenshot" loading="lazy"><figcaption><em>Source: <a href="https://seedance2-5.co/" rel="noopener">Seedance 2.5</a></em></figcaption></figure>
+
+  <footer>Published by Daniel Okonkwo (Senior ML Engineer). References: <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" rel="noopener">Artificial Analysis Image-to-Video Leaderboard</a> and <a href="https://seedance2-5.co/" rel="noopener">Seedance 2.5</a>.</footer>
+</main>
+</body>
+</html>
